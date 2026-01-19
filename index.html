@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=play_circle" />
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <section class="relative min-h-screen bg-[#23BDEE] text-white bg-cover bg-center bg-no-repeat 
+        px-6 md:px-12 lg:px-20 flex flex-col">
+
+        <!-- Bottom Shap -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
+
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none" class="relative block w-[calc(100%+1.3px
+                    h-150px)]">
+                <path d="M600,112.77C268.63,112.77,0,65.52,0,7.23V120H1200V7.23C1200,65.52,931.37,112.77,600,112.77Z"
+                    class="fill-white"></path>
+            </svg>
+        </div>
+        <nav class="flex justify-between items-center py-6 relative z-20">
+            <div class="text-2xl font-bold">
+                <img src="./images/logo/Group 112.png" alt="" class="h-10 w-auto">
+            </div>
+            <!-- Menu -->
+            <ul class="hidden md:flex space-x-10 font-medium">
+                <li><a href="#home">Home</a></li>
+                <li><a href="courses">courses</a></li>
+                <li><a href="career">career</a></li>
+                <li><a href="blog">blog</a></li>
+                <li><a href="about us">About Us</a></li>
+            </ul>
+            <div class="hidden md:flex items-center gap-3">
+                <button class="bg-white text-black px-6 py-2 rounded-full font-medium">Login</button>
+                <button class="bg-gray-200 text-black px-6 py-2 rounded-full font-medium">Sign Up</button>
+            </div>
+        </nav>
+        <!--hero section  -->
+        <div class="flex flex-col md:flex-row items-center justify-between flex-1 gap-10 py-10 relative z-10">
+            <!-- Left side -->
+            <div class="flex-1 space-y-6 text-center md:text-left">
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight max-w-lg mx-auto md:mx-0">
+                    <span class="text-orange-400">Studying</span> Online is now much easier
+                </h1>
+                <p class="max-w-md mx-auto md:mx-0 text-white/90">TOTC is an interesting platform that will teach you in
+                    more an interactive way</p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                    <button class="bg-white text-teal-600 font-semibold px-6 py-2 rounded-full shadow">Join for
+                        free</button>
+                    <button class="inline-flex items-center gap-3 font-medium">
+                        <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-600 text-white">
+                            <span class="material-symbols-outlined text-[28px]">
+                                play_circle
+                            </span>
+                        </span>
+
+                        <span class="text-black">Watch how it works</span>
+                    </button>
+                </div>
+            </div>
+            <!-- Right Side -->
+            <div class="flex-1 relative ">
+                <img src="./images/Group 48095442.png" alt=""
+                    class="max-w-xs sm:max-w-sm lg:max-w-md mx-auto relative z-10 w-full">
+            </div>
+        </div>
+
+    </section>
+    <!-- Second part -->
+    <section class="py-16 bg-white">
+        <div class="text-center max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold text-gray-900">Our Success</h2>
+            <p class="mt-2 text-gray-500">Ornare id fames interdum porttitor nulla turpis etiam. Diam vitae sollicitudin
+                at nec
+                <br> nam et pharetra gravida. Adipiscing a quis ultrices eu ornare tristique vel nisl orci.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mt-8">
+                <div>
+                    <p class="text-4xl font-bold text-sky-600">15K+</p>
+                    <p class="text-gray-600">Students</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold text-sky-600">75%</p>
+                    <p>Total Success</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold text-sky-600">35</p>
+                    <p>Main Questions</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold text-sky-600">26</p>
+                    <p>Chief Experts</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold text-sky-600">16</p>
+                    <p>Years Of Experience</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- All in 3 part -->
+    <section class="py-16 bg-white ">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold text-[#2F327D]">All-In-One<span class="text-[#00CBB8]">Cloud
+                    Software</span></h2>
+            <p>TOTC is one powerful online software suite that combines all the tools
+                <br> needed to run a successful school
+                or office.
+            </p>
+            <!-- CARd 1 -->
+            <div class="grid md:grid-cols-3 gap-8 mt-20">
+                <div class="p-6 shadow rounded-2xl ">
+                    <img src="./images/Group 79.png" alt="" class="mx-auto w-20 mt-14">
+                    <h3 class="mt-3 font-bold text-[#2F327D]">
+                        Online Billing, <br>Invoicing, & Contracts
+                        <p class="mt-3 text-gray-600">Simple and secure control of your organization’s financial and
+                            legal transactions. Send customized invoices and contracts</p>
+                    </h3>
+                </div>
+                <!-- CARD 2 -->
+                <div class="p-6 shadow rounded-2xl ">
+                    <img src="./images/Group 80.png" alt="" class="mx-auto w-20 mt-14">
+                    <h3 class="mt-3 font-bold text-[#2F327D]">
+                        Easy Scheduling & Attendance Tracking
+                        <p class="mt-3 text-gray-600">Schedule and reserve classrooms at one campus or multiple
+                            campuses. Keep detailed records of student attendance</p>
+                    </h3>
+                </div>
+                <!-- CARD 3 -->
+                <div class="p-6 shadow rounded-2xl ">
+                    <img src="./images/Group 81.png" alt="" class="mx-auto w-20 mt-14">
+                    <h3 class="mt-3 font-bold text-[#2F327D]">
+                        Customer Tracking
+                        <p class="mt-3 text-gray-600">Automate and track emails to individuals or groups. Skilline’s
+                            built-in system helps organize your organization </p>
+                    </h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- TOTC 4 part -->
+    <section class="max-w-5xl mx-auto px-6 py-12 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4 text-[#2F327D]">What is <span class="text-teal-500">TOTC?</span>
+        </h2>
+        <p class="text-gray-500 max-w-3xl mx-auto mb-10 ">TOTC is a platform that allows educators to create online
+            classes whereby they can
+            store the course materials online; manage assignments, quizzes
+            and exams; monitor due dates; grade results and provide students
+            with feedback all in one place.</p>
+
+        <!-- CARD ROW -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2 ">
+            <!-- card 1 -->
+            <div class="relative overflow-hidden rounded-3xl shadow-lg">
+                <img src="./images/Group 22.png" class="w-full h-56 object-cover" alt="">
+                <div class="absolute inset-0 bg-black/10 flex flex-col items-center justify-center text-white">
+                    <h3 class="text-lg font-semibold text-white mb-3">FOR INSTRUCTORS</h3>
+                    <button class=" text-white font-medium px-4 py-2 rounded-full shadow">Start a class
+                        today</button>
+                </div>
+            </div>
+            <!-- card 2 -->
+            <div class="relative overflow-hidden rounded-3xl shadow-lg">
+                <img src="./images/Group 23.png" class="w-full h-56 object-cover" alt="">
+                <div class="absolute inset-0 bg-black/10 flex flex-col items-center justify-center text-white">
+                    <h3 class="text-lg font-semibold text-white mb-3">FOR STUDENTS</h3>
+                    <button class="bg-teal-500 text-white font-medium px-4 py-2 rounded-full shadow">Enter access
+                        Code</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Physical 5 part -->
+    <section class="max-w-6xl mx-auto px-6 py-12 ">
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+            <!-- left side  -->
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h2 class="text-2xl md:text-3xl font-bold text-indigo-900 relative inline-block">
+                    <span class="absolute -left-3 top-1 w-10 h-10 bg-emerald-400 rounded-full">
+                    </span>
+                    <span class="relative"> Everything you can do in a physical <br> classroom,
+                        <span class="text-teal-500"> you can do with TOTC</span></span>
+                </h2>
+                <p class="mt-4 text-gray-600 ">TOTC’s school management software helps traditional <br> and online
+                    schools manage scheduling, attendance, <br> payments and virtual classrooms all in one secure <br>
+                    cloud-based system.</p>
+                <a href="#" class="mt-3 inline-block text-blue-600 underline font-medium"> Learn more</a>
+            </div>
+            <!-- Right column -->
+            <div class="lg:w-1/2 relative flex justify-center">
+                <div class="rounded-2xl overflow-hidden shadow-lg">
+                    <img src="./images/Group 48095441.png" class="w-full h-auto" alt="">
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- FEATURES 6 Part-->
+    <section class="max-w-6xl mx-auto px-6 py-12 ">
+        <div class="text-center mb-8">
+            <h6 class="text-indigo-900 font-bold text-3xl ">OUR <span class="text-teal-500 "> FEATURES</span>
+            </h6>
+            <p class="text-gray-600 mt-2">This very extraordinary feature, can make learning activities more efficient
+            </p>
+        </div>
+        <!-- content -->
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+            <div class="lg:w-1/2 flex justify-center ">
+                <div class="rounded-2xl shadow-lg overflow-hidden">
+                    <img class="w-auto rounded-2xl" src="./images/features/Group 106.png" alt="">
+                </div>
+            </div>
+            <!-- Right Part -->
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h4 class="text-2xl md:text-3xl font-bold text-indigo-900 mt-10 lg:mt-0">A <span class="text-teal-500">
+                        User Interface</span> designed for the classroom</h4>
+                <ul class="mt-10 space-y-4">
+                    <li class="flex items-center gap-3 rounded-3xl">
+                        <div>
+                            <!--  class="flex items-center justify-center w-10 h-10 bg-gray-100 rounded-full shadow-md" -->
+                            <img src="./images/features/Group 48095445.png" class="w-5 h-5" alt="">
+                        </div>
+                        <span class="text-gray-600">Teachers don’t get lost in the grid view <br> and have a dedicated
+                            Podium space.
+                        </span>
+                    </li>
+                    <li class="flex items-center gap-3 rounded-3xl">
+                        <div>
+                            <!--  class="flex items-center justify-center w-10 h-10 bg-gray-100 rounded-full shadow-md" -->
+                            <img src="./images/features/Group 48095446.png" class="w-5 h-5" alt="">
+                        </div>
+                        <span class="text-gray-600">TA’s and presenters can be moved to the front of the class.
+                        </span>
+                    </li>
+                    <li class="flex items-center gap-3 rounded-3xl">
+                        <div>
+                            <!--  class="flex items-center justify-center w-10 h-10 bg-gray-100 rounded-full shadow-md" -->
+                            <img src="./images/features/Group 48095447.png" class="w-5 h-5" alt="">
+                        </div>
+                        <span class="text-gray-600">Teachers can easily see all students and class data at one time.
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- 7 Part -->
+    <section class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+            <!-- left -->
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h2 class="font-bold text-4xl ">
+
+                    <span class="text-teal-500">Tools</span>
+                    <span class="text-blue-600">For feature</span> <br>
+                    <span class="text-blue-600">And Learns</span>
+                </h2>
+                <p class="text-gray-500 mt-4 ">Class has a dynamic set of teaching tools built to <br> be deployed and
+                    used during class.
+                    Teachers can handout assignments in real-time for <br> students to complete and submit.</p>
+            </div>
+            <div class="lg:w-1/2 relative flex justify-center ">
+                <img src="./images/features/Group 122 (1).png" class="rounded-2xl w-4/5 h-auto" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- 8 Part -->
+    <section class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+            <!-- left side -->
+            <div class="lg:w-1/2 flex justify-center">
+                <img src="./images/features/Group 92.png" class="rounded-2xl h-[60vh] object-cover" alt="">
+            </div>
+            <!-- right side -->
+            <div class="lg:w1/2 text-center lg:text-left">
+                <h2 class="text-indigo-900 text-4xl font-bold">Assessments,<span class="text-teal-500">Quizzes,<br>
+                    </span>Tests</h2>
+                <p class="text-gray-500 mt-4 ">Easily launch live assignments, quizzes, and tests.
+                    Student results are automatically entered in the online gradebook.</p>
+            </div>
+        </div>
+
+    </section>
+    <!-- 9 part -->
+    <section class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row items-center gap-10 ">
+            <!-- left side  -->
+            <div class="lg:w1/2 text-center lg:text-left ">
+                <h2 class="text-teal-500 text-3xl font-bold">
+                    Class Management <span class=" text-indigo-900"><br> Tools for Educators</span>
+                </h2>
+                <p class="text-gray-500 mt-4 ">Class provides tools to help run and manage the class <br> such as Class
+                    Roster,Attendance, and more. With the <br> Gradebook, teachers can review and grade tests and
+                    <br>quizzes in real-time.
+                </p>
+            </div>
+            <!-- right side -->
+            <div class="lg:w-1/2 flex justify-center">
+                <img class="rounded-2xl h-[60vh] object-cover" src="./images/features/Group 124.png" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- 10 Part -->
+    <section class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+
+            <div class="lg:w-1/2 flex justify-center">
+                <img src="./images/features/Group 106.png" class="rounded-2xl h-[60vh] object-cover" alt="">
+            </div>
+            <div class="lg:w1/2 text-center lg:text-left">
+                <h2 class="text-indigo-900 text-4xl font-bold">One-On-One <br> <span class="text-teal-500">Discussion
+                    </span></h2>
+                <p class="text-gray-500 mt-4 ">Teachers and teacher assistants
+                    can talk with students privately without leaving the Zoom environment.</p>
+            </div>
+
+        </div>
+        <div class="flex  justify-center mt-6">
+            <a href="#" class="py-2 border border-teal-500 text-teal-500 rounded-full text-sm font-medium px-6">See more
+                Features </a>
+        </div>
+    </section>
+    <!-- part 11 -->
+    <section class="max-w-6xl mx-auto px-6 py-12 flex flex-col lg:flex-row items-center justify-center gap-12">
+        <!-- left side -->
+        <div class="lg:w1/2 text-center lg:text-left">
+            <p class="uppercase Tracking-[0.3em] text-sm text-gray-500 font-semibold mb-4"> Testimonial</p>
+            <h2 class=" font-bold text-3xl md:text-4xl text-[#2f327d] mb-4"> What They say?</h2>
+            <p class="text-gray-600 mb-2 ">
+                TOTC has got more than 100k positive ratings from our users around the world. <br>
+            </p>
+            <p class="text-gray-600 mb-2 ">
+                Some of the students and teachers were greatly helped by the Skilline.
+            </p>
+            <p class="text-gray-600 mb-2 ">
+                Are you too? Please give your assessment <br>
+            </p>
+            <button
+                class="flex items-center gap-3 px-6 py-2 border border-teal-500 text-teal-500 rounded-full font-medium">
+                Write your assessment
+                <span class="flex items-center justify-center w-8 h-8 rounded-full border border-teal-500">
+                    <span class="material-symbols-outlined">
+                        arrow_forward
+                    </span>
+                </span>
+            </button>
+        </div>
+        <!-- Right part -->
+        <div class="relative max-w-sm w-full">
+            <div class="rounded-2xl p-3">
+                <img class="rounded-2xl w-full shadow-md" src="./images/features/Mask Group.png" alt="">
+            </div>
+            <button
+                class="absolute top-1/2 right-0 -translate-y-1/2 -translate-x-1/3 bg-white rounded-full shadow-md w-10 h-10 flex items-center justify-center text-gray-600">
+                <span class="text-xl text-teal-500">></span>
+            </button>
+            <!-- testiomonal -->
+            <div
+                class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-full bg-white shadow-lg rounded-2xl p-6 ml-20">
+                <p class=" text-gray-600 mb-4 ">"Thank you so much for your help. It's exactly what I've been looking
+                    for. You won't regret it. It really saves me time and effort. TOTC is exactly what our business has
+                    been lacking."</p>
+                <div class=" flex justify-between items-center  ">
+                    <div>
+                        <p class="font-semibold text-gray-900 mb-0">Gloria Rose</p>
+                    </div>
+                    <div class="text-yellow-400 text-lg ">
+                        <span class="material-symbols-outlined mt-4"> star </span>
+                        <span class="material-icons mt-4"> star </span>
+                        <span class="material-icons mt-4"> star </span>
+                        <span class="material-icons mt-4"> star </span>
+                        <span class="material-icons mt-4"> star </span>
+                        <br>
+                        <small class="text-gray-500">12 Reviews at Yelp</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Part 12 -->
+    <section class="max-w-6xl mx-auto px-20 py-16 mt-10 ">
+        <div class="text-center mb-12 ">
+            <h2 class="text-2xl md:text-3xl font-bold text-[#2f327D] mt-10">Lastest News and Resources</h2>
+            <p class="text-gray-500 mt-2 ">See the developments that have occurred to TOTC in the world</p>
+        </div>
+        <!-- Grid -->
+        <div class="grid grid-cols-2 gap-10 items-start">
+            <!-- left -->
+            <div class="space-y-4">
+                <img src="./images/features/Group 40.png" class="rounded-2xl shadow-md w-full object-cover h-[260px] "
+                    alt="">
+                <div class="space-y-2">
+                    <span class="bg-teal-500 text-white text-xs font-semibold px-3 py-1 rounded-full">News</span>
+                    <h3 class="text-lg md:text-xl font-semibold text-gray-800">Class adds $30 million to its balance
+                        sheet for a Zoom-friendly edtech solution</h3>
+                    <p class="text-gray-600 text-sm">Class, launched less than a year ago by Blackboard co-founder
+                        Michael Chasen, integrates exclusively...</p>
+                    <a href="#" class="text-teal-600 underline font-medium text-sm ">Read more</a>
+                </div>
+            </div>
+            <!-- right side  -->
+            <div class="grid gap-12 mt-10">
+                <div class=" flex gap-4">
+                    <div class="relative">
+                        <img src="./images/features/Rectangle 33.png" class="w-60 h-24 rounded-xl object-cover shadow"
+                            alt="">
+                        <span
+                            class="absolute bottom-2 right-2 bg-teal-500 text-white  text-[10px] font-semibold px-2 py-0.5 rounded-full">PRESS
+                            REALESE</span>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 text-sm md:text-base">Class Technologies Inc. Closes $30
+                            Million Series A Financing to Meet High Demand
+                        </h4>
+                        <p class="text-gray-500 text-xs md:text-sm">Class Technologies Inc., the company that created
+                            Class,...</p>
+                    </div>
+                </div>
+
+                <div class=" flex gap-4">
+                    <div class="relative">
+                        <img src="./images/features/Group 42.png" class="w-60 h-24 rounded-xl object-cover shadow"
+                            alt="">
+                        <span
+                            class="absolute bottom-2 right-2 bg-teal-500 text-white  text-[10px] font-semibold px-2 py-0.5 rounded-full">NEWS</span>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 text-sm md:text-base">Zoom’s earliest investors are
+                            betting millions on a better Zoom for schools
+                        </h4>
+                        <p class="text-gray-500 text-xs md:text-sm">Zoom was never created to be a consumer product.
+                            Nonetheless, the...</p>
+                    </div>
+                </div>
+                <div class=" flex gap-4">
+                    <div class="relative">
+                        <img src="./images/features/Group 43.png" class="w-60 h-24 rounded-xl object-cover shadow"
+                            alt="">
+                        <span
+                            class="absolute bottom-2 right-2 bg-teal-500 text-white  text-[10px] font-semibold px-2 py-0.5 rounded-full">PRESS
+                            REALESE</span>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 text-sm md:text-base">Former Blackboard CEO Raises $16M
+                            to Bring LMS Features to Zoom Classrooms
+                        </h4>
+                        <p class="text-gray-500 text-xs md:text-sm">This year, investors have reaped big financial
+                            returns from betting on Zoom...</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-10 text-center text-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col items-center mb-6 ">
+                <div class="flex items-center gap-3 mb-4 ">
+                    <img src="./images/logo/Group 112.png" class="h-10 " alt="">
+                    <span class="font-bold">Virtual Class <br> <span class="font-normal">For Zoom</span> </span>
+                </div>
+                <p class="text-gray-300 ">Subscribe to get our Newsletter</p>
+                <form action="" class="flex items-center gap-2 max-w-md w-full justify-center ">
+                    <input type="text" name="" id="" placeholder="Your E-mail"
+                        class="w-full rounded-full px-4 py-2 bg-slate-800 text-white placeholder-gray-400">
+                    <button class="bg-teal-500 rounded-full px-6 py-2 font-semibold">Subscribe </button>
+                </form>
+            </div>
+            <div class="text-gray-400 text-sm space-x-4 ">
+                <a href="#" class="">Careers</a> |
+                <a href="#" class="">Privacy Policy</a> |
+                <a href="#" class="">Terms & Conditions</a> |
+            </div>
+            <div>
+                <p class="text-gray-400 text-sm mt-3"> &copy 2021 Class Technology inc.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+
+</html>
